@@ -7,6 +7,13 @@ The analysis focuses on two primary business pillars: **Sales Performance** and 
 
 ---
 
+## 📂 Dataset Source
+> ⚠️ **Note on Data Size:** Due to GitHub's file size limitations for large datasets, the raw CSV files are not uploaded directly to this repository. You can download the complete official dataset from the following link:
+> 
+> 👉 **[Kaggle: Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)**
+
+---
+
 ## 📊 Dashboard Visuals
 
 ### Page 1: Sales & Revenue Overview
