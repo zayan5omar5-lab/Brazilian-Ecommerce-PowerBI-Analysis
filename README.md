@@ -17,10 +17,10 @@ The analysis focuses on two primary business pillars: **Sales Performance** and 
 ## 📊 Dashboard Visuals
 
 ### Page 1: Sales & Revenue Overview
-![Sales Overview](Screenshots/image_373a65.png)
+![Sales Overview](Screenshots/photo_5947404119045773283_y.jpg)
 
 ### Page 2: Delivery & Operations Performance
-![Delivery Operations](Screenshots/image_373afc.png)
+![Delivery Operations](Screenshots/photo_5947404119045773284_y.jpg)
 
 ---
 
